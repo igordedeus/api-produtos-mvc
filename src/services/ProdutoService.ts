@@ -12,4 +12,12 @@ export class ProdutoService {
         return this.produtoRepository.listarTodos();
     }
 
+    buscarPorId(id: number): Produto | undefined {
+        return this.produtoRepository.buscarPorId(id);
+    }
+
+    buscarPorNome(nome: string): Produto[] {
+        return this.produtoRepository.buscarPorNome(nome);
+    }
+
 }

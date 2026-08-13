@@ -11,4 +11,14 @@ export class ProdutoRepository {
     listarTodos(): Produto[] {
         return this.produtos;
     }
+
+    buscarPorId(id: number): Produto | undefined {
+        return this.produtos.find(produto => produto.id === id);
+    }
+
+    buscarPorNome(nome: string): Produto[] {
+        return this.produtos.filter(
+            produto => produto.nome.toLowerCase() === nome.toLowerCase()
+            );
+    }
 }

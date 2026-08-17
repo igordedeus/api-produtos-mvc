@@ -150,3 +150,7 @@ Uma evolução futura da arquitetura pode substituir o Repository em memória po
 A separação das responsabilidades permite que alterações em uma camada tenham menor impacto sobre as demais.
 
 Por exemplo, a implementação atual do Repository em memória pode futuramente ser substituída por uma implementação com banco de dados, mantendo Controller, Service e Model com poucas ou nenhuma alteração.
+
+## Diagrama de Arquitetura
+
+![Arquitetura da API](docs/arquitetura.png)

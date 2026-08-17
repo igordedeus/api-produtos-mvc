@@ -1,0 +1,61 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Página-1" id="oN6O0wrBsXJCaOIDwvX_">
+    <mxGraphModel dx="1542" dy="815" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="PerzcGwfswDNBVhXB6cP-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Cliente / Parceiro" vertex="1">
+          <mxGeometry height="60" width="120" x="354" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="PerzcGwfswDNBVhXB6cP-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="ProdutoRoutes.ts" vertex="1">
+          <mxGeometry height="60" width="120" x="354" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="PerzcGwfswDNBVhXB6cP-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="ProdutoController.ts" vertex="1">
+          <mxGeometry height="60" width="120" x="354" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="PerzcGwfswDNBVhXB6cP-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="ProdutoService.ts" vertex="1">
+          <mxGeometry height="60" width="120" x="354" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="PerzcGwfswDNBVhXB6cP-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="ProdutoRepository.ts" vertex="1">
+          <mxGeometry height="60" width="120" x="354" y="590" as="geometry" />
+        </mxCell>
+        <mxCell id="PerzcGwfswDNBVhXB6cP-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Produto (Model)" vertex="1">
+          <mxGeometry height="60" width="120" x="354" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="PerzcGwfswDNBVhXB6cP-8" parent="1" style="html=1;shadow=0;dashed=0;align=center;verticalAlign=middle;shape=mxgraph.arrows2.arrow;dy=0.6;dx=40;direction=south;notch=0;" value="" vertex="1">
+          <mxGeometry height="70" width="35" x="396" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="PerzcGwfswDNBVhXB6cP-11" parent="1" style="html=1;shadow=0;dashed=0;align=center;verticalAlign=middle;shape=mxgraph.arrows2.arrow;dy=0.6;dx=40;direction=south;notch=0;" value="" vertex="1">
+          <mxGeometry height="70" width="35" x="396" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="PerzcGwfswDNBVhXB6cP-12" parent="1" style="html=1;shadow=0;dashed=0;align=center;verticalAlign=middle;shape=mxgraph.arrows2.arrow;dy=0.6;dx=40;direction=south;notch=0;" value="" vertex="1">
+          <mxGeometry height="70" width="35" x="396.5" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="PerzcGwfswDNBVhXB6cP-13" parent="1" style="html=1;shadow=0;dashed=0;align=center;verticalAlign=middle;shape=mxgraph.arrows2.arrow;dy=0.6;dx=40;direction=south;notch=0;" value="" vertex="1">
+          <mxGeometry height="70" width="35" x="396" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="PerzcGwfswDNBVhXB6cP-14" parent="1" style="html=1;shadow=0;dashed=0;align=center;verticalAlign=middle;shape=mxgraph.arrows2.arrow;dy=0.6;dx=40;direction=south;notch=0;" value="" vertex="1">
+          <mxGeometry height="70" width="35" x="396.5" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="PerzcGwfswDNBVhXB6cP-15" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;div&gt;Armazenamento em memória&lt;/div&gt;&lt;div&gt;Produto[]&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="540" y="605" as="geometry" />
+        </mxCell>
+        <mxCell id="PerzcGwfswDNBVhXB6cP-17" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=17;fontStyle=1" value="&#xa;API REST de Produtos — Arquitetura MVC&#xa;&#xa;" vertex="1">
+          <mxGeometry height="30" width="460" x="183" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="PerzcGwfswDNBVhXB6cP-18" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="HTTP/JSON" vertex="1">
+          <mxGeometry height="30" width="60" x="320" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="PerzcGwfswDNBVhXB6cP-19" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="encaminha requisição" vertex="1">
+          <mxGeometry height="30" width="60" x="320" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="PerzcGwfswDNBVhXB6cP-20" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&#xa;chama operação&#xa;&#xa;" vertex="1">
+          <mxGeometry height="30" width="60" x="320" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="PerzcGwfswDNBVhXB6cP-21" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&#xa;acessa dados&#xa;&#xa;" vertex="1">
+          <mxGeometry height="30" width="60" x="320" y="540" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
